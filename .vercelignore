@@ -1,0 +1,7 @@
+.playwright-mcp/
+tools/
+.DS_Store
+.git/
+.env
+.env.*
+*.log

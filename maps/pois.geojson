@@ -1,0 +1,453 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9233652,
+          52.386467
+        ]
+      },
+      "properties": {
+        "id": "hotel",
+        "sourceId": "hotel",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "centraal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8976994,
+          52.379479
+        ]
+      },
+      "properties": {
+        "id": "centraal",
+        "sourceId": "centraal",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "noorderpark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9187004,
+          52.3889316
+        ]
+      },
+      "properties": {
+        "id": "noorderpark",
+        "sourceId": "noorderpark",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ijplein",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9082541,
+          52.3817144
+        ]
+      },
+      "properties": {
+        "id": "ijplein",
+        "sourceId": "ijplein",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "buiksloterweg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9031334,
+          52.3822304
+        ]
+      },
+      "properties": {
+        "id": "buiksloterweg",
+        "sourceId": "buiksloterweg",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "schiphol",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.7620721,
+          52.3095969
+        ]
+      },
+      "properties": {
+        "id": "schiphol",
+        "sourceId": "schiphol",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "damrak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8983795,
+          52.3769878
+        ]
+      },
+      "properties": {
+        "id": "damrak",
+        "sourceId": "damrak",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dam",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8923511,
+          52.3731162
+        ]
+      },
+      "properties": {
+        "id": "dam",
+        "sourceId": "dam",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "begijnhof",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8900431,
+          52.3694314
+        ]
+      },
+      "properties": {
+        "id": "begijnhof",
+        "sourceId": "begijnhof",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flowers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8907645,
+          52.3669308
+        ]
+      },
+      "properties": {
+        "id": "flowers",
+        "sourceId": "flowers",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jordaan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8810958,
+          52.3754157
+        ]
+      },
+      "properties": {
+        "id": "jordaan",
+        "sourceId": "jordaan",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8849938,
+          52.3688508
+        ]
+      },
+      "properties": {
+        "id": "nine",
+        "sourceId": "nine",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vangogh",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.88109,
+          52.3583673
+        ]
+      },
+      "properties": {
+        "id": "vangogh",
+        "sourceId": "vangogh",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rijks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8850395,
+          52.3598431
+        ]
+      },
+      "properties": {
+        "id": "rijks",
+        "sourceId": "rijks",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8840807,
+          52.3751558
+        ]
+      },
+      "properties": {
+        "id": "anne",
+        "sourceId": "anne",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nemo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9121113,
+          52.3738532
+        ]
+      },
+      "properties": {
+        "id": "nemo",
+        "sourceId": "nemo",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adam",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9021378,
+          52.3837725
+        ]
+      },
+      "properties": {
+        "id": "adam",
+        "sourceId": "adam",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zaanse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8179761,
+          52.4750534
+        ]
+      },
+      "properties": {
+        "id": "zaanse",
+        "sourceId": "zaanse",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dekat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8178602,
+          52.4749894
+        ]
+      },
+      "properties": {
+        "id": "dekat",
+        "sourceId": "dekat",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vondel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.864119,
+          52.3571974
+        ]
+      },
+      "properties": {
+        "id": "vondel",
+        "sourceId": "vondel",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "albert",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8917785,
+          52.3552329
+        ]
+      },
+      "properties": {
+        "id": "albert",
+        "sourceId": "albert",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "christmas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8815398,
+          52.3572706
+        ]
+      },
+      "properties": {
+        "id": "christmas",
+        "sourceId": "christmas",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oosterdok",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9070167,
+          52.3749662
+        ]
+      },
+      "properties": {
+        "id": "oosterdok",
+        "sourceId": "oosterdok",
+        "sourceType": "place"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moeders",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8749777,
+          52.3718427
+        ]
+      },
+      "properties": {
+        "id": "moeders",
+        "sourceId": "moeders",
+        "sourceType": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "winkel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8862338,
+          52.3790841
+        ]
+      },
+      "properties": {
+        "id": "winkel",
+        "sourceId": "winkel",
+        "sourceType": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hannekes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9116163,
+          52.3762934
+        ]
+      },
+      "properties": {
+        "id": "hannekes",
+        "sourceId": "hannekes",
+        "sourceType": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sluisje",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.9382277,
+          52.3912178
+        ]
+      },
+      "properties": {
+        "id": "sluisje",
+        "sourceId": "sluisje",
+        "sourceType": "restaurant"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heem",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.8999013,
+          52.3568154
+        ]
+      },
+      "properties": {
+        "id": "heem",
+        "sourceId": "heem",
+        "sourceType": "restaurant"
+      }
+    }
+  ]
+}

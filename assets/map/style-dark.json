@@ -1,0 +1,200 @@
+{
+  "version": 8,
+  "name": "Amsterdam offline dark",
+  "glyphs": "/assets/map/fonts/{fontstack}/{range}.pbf",
+  "sprite": "/assets/map/sprites/dark",
+  "sources": {
+    "base": {
+      "type": "vector",
+      "url": "pmtiles://idb://amsterdam",
+      "attribution": "© OpenStreetMap contributors · Protomaps"
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "background",
+      "paint": {
+        "background-color": "#101d23"
+      }
+    },
+    {
+      "id": "landuse",
+      "type": "fill",
+      "source": "base",
+      "source-layer": "landuse",
+      "paint": {
+        "fill-color": "#203032"
+      }
+    },
+    {
+      "id": "parks",
+      "type": "fill",
+      "source": "base",
+      "source-layer": "landuse",
+      "filter": [
+        "in",
+        [
+          "get",
+          "kind"
+        ],
+        [
+          "literal",
+          [
+            "park",
+            "forest",
+            "wood",
+            "nature_reserve",
+            "garden"
+          ]
+        ]
+      ],
+      "paint": {
+        "fill-color": "#294a3b"
+      }
+    },
+    {
+      "id": "water",
+      "type": "fill",
+      "source": "base",
+      "source-layer": "water",
+      "paint": {
+        "fill-color": "#163b4b"
+      }
+    },
+    {
+      "id": "buildings",
+      "type": "fill",
+      "source": "base",
+      "source-layer": "buildings",
+      "minzoom": 13,
+      "paint": {
+        "fill-color": "#354343",
+        "fill-opacity": 0.75
+      }
+    },
+    {
+      "id": "minor-roads",
+      "type": "line",
+      "source": "base",
+      "source-layer": "roads",
+      "paint": {
+        "line-color": "#526061",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0.5,
+          15,
+          2.4
+        ]
+      }
+    },
+    {
+      "id": "major-roads",
+      "type": "line",
+      "source": "base",
+      "source-layer": "roads",
+      "filter": [
+        "in",
+        [
+          "get",
+          "kind"
+        ],
+        [
+          "literal",
+          [
+            "highway",
+            "major_road",
+            "medium_road"
+          ]
+        ]
+      ],
+      "paint": {
+        "line-color": "#b49d76",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          0.8,
+          15,
+          4
+        ]
+      }
+    },
+    {
+      "id": "road-labels",
+      "type": "symbol",
+      "source": "base",
+      "source-layer": "roads",
+      "minzoom": 13,
+      "layout": {
+        "symbol-placement": "line",
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          ""
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": 11
+      },
+      "paint": {
+        "text-color": "#f1efe4",
+        "text-halo-color": "#263238",
+        "text-halo-width": 1.2
+      }
+    },
+    {
+      "id": "place-labels",
+      "type": "symbol",
+      "source": "base",
+      "source-layer": "places",
+      "layout": {
+        "text-field": [
+          "coalesce",
+          [
+            "get",
+            "name"
+          ],
+          ""
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          7,
+          11,
+          15,
+          16
+        ]
+      },
+      "paint": {
+        "text-color": "#f1efe4",
+        "text-halo-color": "#263238",
+        "text-halo-width": 1.5
+      }
+    }
+  ]
+}

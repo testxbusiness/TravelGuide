@@ -1,0 +1,1598 @@
+{
+  "schemaVersion": 1,
+  "lastReviewed": "2026-12-03",
+  "locale": "it-IT",
+  "timezone": "Europe/Amsterdam",
+  "currency": "EUR",
+  "trip": {
+    "id": "amsterdam-2026-12",
+    "title": "Amsterdam in famiglia",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-08",
+    "travelers": {
+      "adults": 2,
+      "teenagers": 2,
+      "teenAge": 14
+    },
+    "pace": "equilibrato",
+    "arrival": {
+      "airport": "AMS",
+      "localTime": "12:00",
+      "approximate": true
+    },
+    "departure": {
+      "airport": "AMS",
+      "localTime": "21:00"
+    },
+    "hotelId": "hotel"
+  },
+  "days": [
+    {
+      "date": "2026-12-04",
+      "title": "Primo incontro con Amsterdam",
+      "entries": [
+        {
+          "time": "12:00",
+          "endTime": null,
+          "title": "Arrivo a Schiphol",
+          "placeIds": [
+            "schiphol"
+          ],
+          "kind": "user_confirmed_approx",
+          "status": "planned",
+          "note": "",
+          "id": "activity-d2b3e85dd76a"
+        },
+        {
+          "time": "14:30",
+          "endTime": null,
+          "title": "Hotel e bagagli",
+          "placeIds": [
+            "hotel"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "Orario stimato; check-in da verificare",
+          "id": "activity-23b139d760f0"
+        },
+        {
+          "time": "15:30",
+          "endTime": null,
+          "title": "Damrak e Piazza Dam",
+          "placeIds": [
+            "damrak",
+            "dam"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-41cc68c0af09"
+        },
+        {
+          "time": "16:30",
+          "endTime": null,
+          "title": "Begijnhof e mercato dei fiori",
+          "placeIds": [
+            "begijnhof",
+            "flowers"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "Anticipare se possibile; se chiusi, passeggiata esterna.",
+          "id": "activity-01460d61dce7"
+        },
+        {
+          "time": "17:30",
+          "endTime": null,
+          "title": "Canali e centro storico",
+          "placeIds": [
+            "nine"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-4bb78602871c"
+        },
+        {
+          "time": "19:30",
+          "endTime": null,
+          "title": "Cena o street food",
+          "placeIds": [],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-ddc25981867c"
+        }
+      ],
+      "transport": "Treno Schiphol–Centraal, poi metro 52 verso Noorderpark oppure F2 gratuito.",
+      "alternative": "Crociera possibile in alternativa al lunedì se disponibili biglietti; non fissarla troppo presto dopo il volo."
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Van Gogh, biciclette e Natale",
+      "entries": [
+        {
+          "time": "09:30",
+          "endTime": "11:15",
+          "title": "Van Gogh Museum",
+          "placeIds": [
+            "vangogh"
+          ],
+          "kind": "timed_ticket",
+          "status": "planned",
+          "note": "",
+          "id": "activity-b490d5f7638c"
+        },
+        {
+          "time": "11:30",
+          "endTime": null,
+          "title": "Mercato Albert Cuyp",
+          "placeIds": [
+            "albert"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-67b9365a587b"
+        },
+        {
+          "time": "12:30",
+          "endTime": null,
+          "title": "Pranzo street food",
+          "placeIds": [
+            "albert"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-6ee1a6e3ac29"
+        },
+        {
+          "time": "13:15",
+          "endTime": "16:15",
+          "title": "Giro in bici",
+          "placeIds": [
+            "bike",
+            "vondel"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "Solo con meteo e fondo adatti; riconsegna entro orario negozio.",
+          "id": "activity-0fcf9adcd755"
+        },
+        {
+          "time": "16:30",
+          "endTime": null,
+          "title": "Christmas Village",
+          "placeIds": [
+            "christmas"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-e671837ca327"
+        },
+        {
+          "time": "19:30",
+          "endTime": null,
+          "title": "Cena",
+          "placeIds": [
+            "heem"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-1e014c3e5989"
+        }
+      ],
+      "transport": "Metro 52 fino a De Pijp o Vijzelgracht; poi a piedi tra musei e mercato.",
+      "alternative": "Se piove: Rijksmuseum alle 14:00 se disponibile e bici lunedì mattina, sostituendo la fascia del Rijksmuseum."
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Mulini e Amsterdam dall’alto",
+      "entries": [
+        {
+          "time": "08:30",
+          "endTime": null,
+          "title": "Partenza hotel",
+          "placeIds": [
+            "hotel",
+            "centraal"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-cb6c02186dad"
+        },
+        {
+          "time": "09:45",
+          "endTime": null,
+          "title": "Arrivo a Zaanse Schans",
+          "placeIds": [
+            "zaanse"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-f6a333730a93"
+        },
+        {
+          "time": "10:00",
+          "endTime": null,
+          "title": "Mulino De Kat",
+          "placeIds": [
+            "dekat"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-8a0eaec7ece3"
+        },
+        {
+          "time": "11:00",
+          "endTime": null,
+          "title": "Zoccoli e formaggi",
+          "placeIds": [
+            "zaanse"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-6a1ec2300acb"
+        },
+        {
+          "time": "12:30",
+          "endTime": null,
+          "title": "Pranzo a Zaanse Schans",
+          "placeIds": [
+            "zaanse"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-248e6727ed83"
+        },
+        {
+          "time": "14:30",
+          "endTime": null,
+          "title": "Rientro a Centraal",
+          "placeIds": [
+            "centraal"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-4df83a5bf508"
+        },
+        {
+          "time": "15:30",
+          "endTime": null,
+          "title": "A’DAM Lookout e altalena",
+          "placeIds": [
+            "adam"
+          ],
+          "kind": "timed_ticket",
+          "status": "planned",
+          "note": "",
+          "id": "activity-ebea17f5dd4c"
+        },
+        {
+          "time": "19:30",
+          "endTime": null,
+          "title": "Cena a Noord",
+          "placeIds": [
+            "sluisje"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "Verificare cucina e apertura; alternativa libera.",
+          "id": "activity-900d64bd4938"
+        }
+      ],
+      "transport": "Treno locale Centraal–Zaandijk Zaanse Schans circa 15–19 min + 15 min a piedi; al rientro F3 per A’DAM.",
+      "alternative": "Se vento forte: spostare A’DAM al primo momento utile; se maltempo persistente, privilegiare attrazioni al chiuso."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Arte, storia e Festival delle Luci",
+      "entries": [
+        {
+          "time": "09:00",
+          "endTime": "11:30",
+          "title": "Rijksmuseum",
+          "placeIds": [
+            "rijks"
+          ],
+          "kind": "timed_ticket",
+          "status": "planned",
+          "note": "",
+          "id": "activity-21d5032b422e"
+        },
+        {
+          "time": "11:30",
+          "endTime": null,
+          "title": "Nove Stradine",
+          "placeIds": [
+            "nine"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-2bc9bf932ba5"
+        },
+        {
+          "time": "12:30",
+          "endTime": null,
+          "title": "Pranzo",
+          "placeIds": [],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-ad5c0f1fb47c"
+        },
+        {
+          "time": "14:00",
+          "endTime": null,
+          "title": "Casa di Anna Frank",
+          "placeIds": [
+            "anne"
+          ],
+          "kind": "timed_ticket",
+          "status": "planned",
+          "note": "",
+          "id": "activity-36fc16c70869"
+        },
+        {
+          "time": "15:30",
+          "endTime": null,
+          "title": "Winkel 43 e Jordaan",
+          "placeIds": [
+            "winkel",
+            "jordaan"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-dde4086b315c"
+        },
+        {
+          "time": "17:30",
+          "endTime": "18:45",
+          "title": "Crociera Light Festival",
+          "placeIds": [
+            "light"
+          ],
+          "kind": "timed_ticket",
+          "status": "planned",
+          "note": "Imbarco da definire; presentarsi 15–20 minuti prima.",
+          "id": "activity-0091102f9884"
+        },
+        {
+          "time": "19:30",
+          "endTime": null,
+          "title": "Cena da Moeders",
+          "placeIds": [
+            "moeders"
+          ],
+          "kind": "restaurant_unconfirmed",
+          "status": "planned",
+          "note": "",
+          "id": "activity-29491fb079a5"
+        }
+      ],
+      "transport": "Metro 52 fino a Vijzelgracht, poi a piedi o tram verso Jordaan. Rientro da Centraal con metro o traghetto.",
+      "alternative": "Se Anna Frank esaurita: esterni, Westerkerk e canali. Se crociera non disponibile: altra serata oppure percorso a piedi."
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Scienza e ultimo giro",
+      "entries": [
+        {
+          "time": "09:00",
+          "endTime": null,
+          "title": "Check-out e deposito bagagli",
+          "placeIds": [
+            "hotel"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "Confermare deposito con reception.",
+          "id": "activity-34dac1169c64"
+        },
+        {
+          "time": "10:00",
+          "endTime": "13:00",
+          "title": "NEMO",
+          "placeIds": [
+            "nemo"
+          ],
+          "kind": "timed_ticket",
+          "status": "planned",
+          "note": "",
+          "id": "activity-e7853aea8548"
+        },
+        {
+          "time": "13:00",
+          "endTime": null,
+          "title": "Pranzo",
+          "placeIds": [
+            "hannekes"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-ed0a1a02d858"
+        },
+        {
+          "time": "14:00",
+          "endTime": null,
+          "title": "Passeggiata Oosterdok",
+          "placeIds": [
+            "oosterdok"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-975dbcd49f0a"
+        },
+        {
+          "time": "16:00",
+          "endTime": null,
+          "title": "Recupero bagagli",
+          "placeIds": [
+            "hotel"
+          ],
+          "kind": "flexible",
+          "status": "planned",
+          "note": "",
+          "id": "activity-6852f81e2278"
+        },
+        {
+          "time": "17:00",
+          "endTime": null,
+          "title": "Partenza verso aeroporto",
+          "placeIds": [
+            "hotel",
+            "centraal",
+            "schiphol"
+          ],
+          "kind": "buffer",
+          "status": "planned",
+          "note": "",
+          "id": "activity-20e3306a5375"
+        },
+        {
+          "time": "18:30",
+          "endTime": null,
+          "title": "Arrivo in aeroporto",
+          "placeIds": [
+            "schiphol"
+          ],
+          "kind": "buffer",
+          "status": "planned",
+          "note": "",
+          "id": "activity-acaec005b56d"
+        },
+        {
+          "time": "21:00",
+          "endTime": null,
+          "title": "Volo di ritorno",
+          "placeIds": [
+            "schiphol"
+          ],
+          "kind": "user_confirmed",
+          "status": "planned",
+          "note": "",
+          "id": "activity-2adaab03a819"
+        }
+      ],
+      "transport": "F2 o metro verso Centraal e passeggiata al NEMO; rientro hotel e treno per Schiphol.",
+      "alternative": "Se ritardi, saltare passeggiata e anticipare aeroporto. Controllare indicazioni compagnia e NS; in caso di disservizi valutare taxi."
+    }
+  ],
+  "places": [
+    {
+      "id": "hotel",
+      "name": "i Hotel",
+      "category": "hotel",
+      "zone": "Noord",
+      "address": "Meeuwenlaan 120, 1021 JN Amsterdam, Paesi Bassi",
+      "description": "Base del viaggio. Metro Noorderpark a circa 3 minuti e traghetto IJplein a circa 10 minuti secondo hotel.",
+      "sourceIds": [
+        "hotel"
+      ],
+      "website": "https://www.ihotel.nl/about",
+      "notes": [
+        "Deposito bagagli al check-out da concordare con reception."
+      ],
+      "coordinates": [
+        4.9233652,
+        52.386467
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/12437675085"
+    },
+    {
+      "id": "centraal",
+      "name": "Amsterdam Centraal",
+      "category": "transport",
+      "zone": "Centrum",
+      "address": "Stationsplein, Amsterdam, Paesi Bassi",
+      "description": "Stazione ferroviaria e interscambio; traghetti sul lato IJ.",
+      "sourceIds": [
+        "ferry"
+      ],
+      "coordinates": [
+        4.8976994,
+        52.379479
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/5017069892"
+    },
+    {
+      "id": "noorderpark",
+      "name": "Noorderpark",
+      "category": "transport",
+      "zone": "Noord",
+      "address": "Metrostation Noorderpark, Amsterdam, Paesi Bassi",
+      "description": "Metro 52 verso Centraal, Rokin, Vijzelgracht e De Pijp.",
+      "sourceIds": [
+        "hotel"
+      ],
+      "coordinates": [
+        4.9187004,
+        52.3889316
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/5737467960"
+    },
+    {
+      "id": "ijplein",
+      "name": "IJplein F2",
+      "category": "transport",
+      "zone": "Noord",
+      "address": "IJplein, Amsterdam, Paesi Bassi",
+      "description": "Traghetto gratuito F2 per Centraal. Controllare ultima corsa.",
+      "sourceIds": [
+        "ferry"
+      ],
+      "coordinates": [
+        4.9082541,
+        52.3817144
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/900151104"
+    },
+    {
+      "id": "buiksloterweg",
+      "name": "Buiksloterweg F3",
+      "category": "transport",
+      "zone": "Noord",
+      "address": "Buiksloterweg, Amsterdam, Paesi Bassi",
+      "description": "Traghetto gratuito F3 per Centraal, vicino ad A’DAM.",
+      "sourceIds": [
+        "ferry"
+      ],
+      "coordinates": [
+        4.9031334,
+        52.3822304
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/294911777"
+    },
+    {
+      "id": "schiphol",
+      "name": "Schiphol Airport",
+      "category": "transport",
+      "zone": "Schiphol",
+      "address": "Schiphol Airport, Paesi Bassi",
+      "description": "Treni per Amsterdam Centraal.",
+      "sourceIds": [
+        "airport"
+      ],
+      "coordinates": [
+        4.7620721,
+        52.3095969
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/46122858"
+    },
+    {
+      "id": "damrak",
+      "name": "Damrak",
+      "category": "sight",
+      "zone": "Centrum",
+      "address": "Damrak, Amsterdam, Paesi Bassi",
+      "description": "Case strette lungo l’acqua e primo scorcio dei canali.",
+      "sourceIds": [],
+      "coordinates": [
+        4.8983795,
+        52.3769878
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/way/1116105054"
+    },
+    {
+      "id": "dam",
+      "name": "Piazza Dam",
+      "category": "sight",
+      "zone": "Centrum",
+      "address": "Dam, Amsterdam, Paesi Bassi",
+      "description": "Palazzo Reale e Nieuwe Kerk, previsti dall’esterno.",
+      "sourceIds": [],
+      "coordinates": [
+        4.8923511,
+        52.3731162
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/94756489"
+    },
+    {
+      "id": "begijnhof",
+      "name": "Begijnhof",
+      "category": "sight",
+      "zone": "Centrum",
+      "address": "Begijnhof, Amsterdam, Paesi Bassi",
+      "description": "Cortile storico residenziale. Visitare con rispetto; orari da controllare.",
+      "sourceIds": [],
+      "bookingStatus": "not_required",
+      "coordinates": [
+        4.8900431,
+        52.3694314
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/26658363"
+    },
+    {
+      "id": "flowers",
+      "name": "Bloemenmarkt",
+      "category": "market",
+      "zone": "Centrum",
+      "address": "Singel, Amsterdam, Paesi Bassi",
+      "description": "Mercato galleggiante dei fiori; singoli negozi con orari variabili.",
+      "sourceIds": [],
+      "coordinates": [
+        4.8907645,
+        52.3669308
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/145953534"
+    },
+    {
+      "id": "jordaan",
+      "name": "Jordaan",
+      "category": "sight",
+      "zone": "Jordaan",
+      "address": "Prinsengracht, Amsterdam, Paesi Bassi",
+      "description": "Canali, ponti, case storiche e vie tranquille.",
+      "sourceIds": [],
+      "coordinates": [
+        4.8810958,
+        52.3754157
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/relation/12011952"
+    },
+    {
+      "id": "nine",
+      "name": "De 9 Straatjes",
+      "category": "sight",
+      "zone": "Canal Belt",
+      "address": "De 9 Straatjes, Amsterdam, Paesi Bassi",
+      "description": "Nove stradine tra i canali, botteghe e caffè.",
+      "sourceIds": [],
+      "coordinates": [
+        4.8849938,
+        52.3688508
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/relation/17947340"
+    },
+    {
+      "id": "vangogh",
+      "name": "Van Gogh Museum",
+      "category": "museum",
+      "zone": "Museumplein",
+      "address": "Museumplein 6, Amsterdam, Paesi Bassi",
+      "description": "Girasoli, autoritratti e storia della vita dell’artista.",
+      "sourceIds": [
+        "van_gogh"
+      ],
+      "durationMinutes": 105,
+      "price": {
+        "adult": 25,
+        "teen14": 0,
+        "familyTotal": 50,
+        "currency": "EUR",
+        "status": "published",
+        "note": ""
+      },
+      "bookingStatus": "required_unconfirmed",
+      "bookingUrl": "https://tickets.vangoghmuseum.nl/it/tickets",
+      "notes": [
+        "Prenotare anche i biglietti gratuiti under 18."
+      ],
+      "coordinates": [
+        4.88109,
+        52.3583673
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/relation/6577680"
+    },
+    {
+      "id": "rijks",
+      "name": "Rijksmuseum",
+      "category": "museum",
+      "zone": "Museumplein",
+      "address": "Museumstraat 1, Amsterdam, Paesi Bassi",
+      "description": "Ronda di notte, Lattaia, maestri olandesi e storia del paese.",
+      "sourceIds": [
+        "rijks"
+      ],
+      "durationMinutes": 150,
+      "openingHours": "09:00–17:00 tutti i giorni",
+      "price": {
+        "adult": 25,
+        "teen14": 0,
+        "familyTotal": 50,
+        "currency": "EUR",
+        "status": "published",
+        "note": ""
+      },
+      "bookingStatus": "recommended_unconfirmed",
+      "bookingUrl": "https://www.rijksmuseum.nl/en/visit",
+      "notes": [
+        "Prenotare fascia oraria anche per i ragazzi."
+      ],
+      "coordinates": [
+        4.8850395,
+        52.3598431
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/29989787"
+    },
+    {
+      "id": "anne",
+      "name": "Casa di Anna Frank",
+      "category": "museum",
+      "zone": "Jordaan",
+      "address": "Westermarkt 20, Amsterdam, Paesi Bassi",
+      "description": "Visita al rifugio e al museo storico. Scale ripide.",
+      "sourceIds": [
+        "anne"
+      ],
+      "durationMinutes": 75,
+      "openingHours": "09:00–22:00 normalmente",
+      "price": {
+        "adult": 16.5,
+        "teen14": 7,
+        "familyTotal": 47.0,
+        "currency": "EUR",
+        "status": "published",
+        "note": ""
+      },
+      "bookingStatus": "required_unconfirmed",
+      "bookingUrl": "https://www.annefrank.org/en/museum/tickets/",
+      "notes": [
+        "Solo biglietti ufficiali online; disponibilità non accertata. Se esaurita: visita esterna, Westerkerk e passeggiata nel Jordaan."
+      ],
+      "coordinates": [
+        4.8840807,
+        52.3751558
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/601081859"
+    },
+    {
+      "id": "nemo",
+      "name": "NEMO Science Museum",
+      "category": "museum",
+      "zone": "Oosterdok",
+      "address": "Oosterdok 2, Amsterdam, Paesi Bassi",
+      "description": "Esperimenti interattivi, tecnologia, scienza e attività pratiche.",
+      "sourceIds": [
+        "nemo"
+      ],
+      "durationMinutes": 180,
+      "openingHours": "10:00–17:30 normalmente; chiuso lunedì 7 dicembre",
+      "price": {
+        "adult": 21.5,
+        "teen14": 21.5,
+        "familyTotal": 86.0,
+        "currency": "EUR",
+        "status": "published",
+        "note": ""
+      },
+      "bookingStatus": "recommended_unconfirmed",
+      "bookingUrl": "https://tickets.nemosciencemuseum.nl/en/tickets",
+      "notes": [
+        "Prezzo verificato anche nelle FAQ ufficiali."
+      ],
+      "coordinates": [
+        4.9121113,
+        52.3738532
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/2741083161"
+    },
+    {
+      "id": "adam",
+      "name": "A’DAM Lookout e Over the Edge",
+      "category": "experience",
+      "zone": "Noord",
+      "address": "Overhoeksplein 5, Amsterdam, Paesi Bassi",
+      "description": "Terrazza panoramica e altalena; scegliere visita con luce diurna.",
+      "sourceIds": [
+        "adam"
+      ],
+      "durationMinutes": 75,
+      "price": {
+        "adult": 24,
+        "teen14": 24,
+        "familyTotal": 96,
+        "currency": "EUR",
+        "status": "from",
+        "note": "Ingresso online 16,50 + altalena 7,50; entrambi tariffa 13+. Verificare combinazione al checkout."
+      },
+      "bookingStatus": "recommended_unconfirmed",
+      "bookingUrl": "https://www.adamlookout.com/en/tickets/",
+      "notes": [
+        "Altezza minima altalena 1,20 m. Operatività soggetta al vento e alle condizioni del momento."
+      ],
+      "coordinates": [
+        4.9021378,
+        52.3837725
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/44824385"
+    },
+    {
+      "id": "light",
+      "name": "Amsterdam Light Festival",
+      "category": "experience",
+      "zone": "Canal Belt",
+      "address": null,
+      "description": "Installazioni luminose sui canali; crociera coperta e riscaldata preferibile.",
+      "sourceIds": [
+        "light"
+      ],
+      "durationMinutes": 75,
+      "openingHours": "Luci 16:30–23:00",
+      "price": {
+        "adult": 29.75,
+        "teen14": 29.75,
+        "familyTotal": 119.0,
+        "currency": "EUR",
+        "status": "from",
+        "note": "Tariffa ufficiale da 29,75; sconto bambini 4–12, non per i ragazzi di 14."
+      },
+      "bookingStatus": "recommended_unconfirmed",
+      "bookingUrl": "https://www.stromma.com/en-nl/amsterdam/amsterdam-light-festival/amsterdam-light-festival-cruise/",
+      "notes": [
+        "Partenza e indirizzo di imbarco dipendono dal biglietto scelto. Presentarsi 15–20 min prima. Alternativa: percorso a piedi, mappa ufficiale eventualmente a pagamento."
+      ]
+    },
+    {
+      "id": "zaanse",
+      "name": "Zaanse Schans",
+      "category": "excursion",
+      "zone": "Zaandam",
+      "address": "Schansend 1, Zaandam, Paesi Bassi",
+      "description": "Villaggio storico con case verdi, mulini, formaggi e zoccoli.",
+      "sourceIds": [
+        "zaan"
+      ],
+      "durationMinutes": 180,
+      "price": {
+        "adult": 0,
+        "teen14": 0,
+        "familyTotal": 0,
+        "currency": "EUR",
+        "status": "published",
+        "note": "Accesso al villaggio; singole attrazioni a pagamento."
+      },
+      "bookingStatus": "not_required",
+      "coordinates": [
+        4.8179761,
+        52.4750534
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/way/177095326"
+    },
+    {
+      "id": "dekat",
+      "name": "Mulino De Kat",
+      "category": "sight",
+      "zone": "Zaanse Schans",
+      "address": "De Kat, Kalverringdijk, Zaandam, Paesi Bassi",
+      "description": "Mulino storico per la produzione di pigmenti.",
+      "sourceIds": [
+        "mills"
+      ],
+      "durationMinutes": 45,
+      "openingHours": "Circa 09:30–16:30; verificare il giorno stesso",
+      "price": {
+        "adult": 7.5,
+        "teen14": 3.75,
+        "familyTotal": 22.5,
+        "currency": "EUR",
+        "status": "published",
+        "note": ""
+      },
+      "bookingStatus": "not_required",
+      "bookingUrl": "https://www.zaanschemolen.nl/en/opening-hours-and-prices/",
+      "coordinates": [
+        4.8178602,
+        52.4749894
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/way/285317879"
+    },
+    {
+      "id": "bike",
+      "name": "MacBike – zona Vondelpark",
+      "category": "experience",
+      "zone": "Museumplein",
+      "address": null,
+      "description": "Noleggio di quattro city bike con freni a mano e lucchetti.",
+      "sourceIds": [
+        "bike"
+      ],
+      "durationMinutes": 180,
+      "price": {
+        "adult": 13.95,
+        "teen14": 13.95,
+        "familyTotal": 55.8,
+        "currency": "EUR",
+        "status": "published",
+        "note": "3 ore; assicurazione e accessori esclusi."
+      },
+      "bookingStatus": "optional_unconfirmed",
+      "bookingUrl": "https://www.macbike.nl/en/bike-rentals/",
+      "notes": [
+        "Verificare sede esatta e orari dal sito contatti. Preferire Vondelpark, evitare strade trafficate, pedalare in fila e usare luci se buio. Rinviare con pioggia forte o ghiaccio."
+      ]
+    },
+    {
+      "id": "vondel",
+      "name": "Vondelpark",
+      "category": "park",
+      "zone": "Oud-Zuid",
+      "address": "Vondelpark, Amsterdam, Paesi Bassi",
+      "description": "Parco ideale per un primo giro in bici, usando percorsi consentiti.",
+      "sourceIds": [],
+      "coordinates": [
+        4.864119,
+        52.3571974
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/relation/17080648"
+    },
+    {
+      "id": "albert",
+      "name": "Albert Cuyp Market",
+      "category": "market",
+      "zone": "De Pijp",
+      "address": "Albert Cuypstraat, Amsterdam, Paesi Bassi",
+      "description": "Pranzo itinerante tra bancarelle: pesce fritto, aringa e stroopwafel.",
+      "sourceIds": [
+        "market"
+      ],
+      "openingHours": "Lun–sab 09:30–17:00; domenica chiuso",
+      "coordinates": [
+        4.8917785,
+        52.3552329
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/relation/7112728"
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas Village",
+      "category": "market",
+      "zone": "Museumplein",
+      "address": "Museumplein, Amsterdam, Paesi Bassi",
+      "description": "Mercatino di Natale gratuito, dal 3 al 27 dicembre.",
+      "sourceIds": [
+        "christmas"
+      ],
+      "openingHours": "12:00–21:00 indicativamente",
+      "coordinates": [
+        4.8815398,
+        52.3572706
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/way/25965389"
+    },
+    {
+      "id": "oosterdok",
+      "name": "Oosterdok",
+      "category": "sight",
+      "zone": "Oosterdok",
+      "address": "Oosterdok, Amsterdam, Paesi Bassi",
+      "description": "Passeggiata sul porto, esterni del museo marittimo e biblioteca OBA.",
+      "sourceIds": [],
+      "coordinates": [
+        4.9070167,
+        52.3749662
+      ],
+      "coordinatePrecision": "area",
+      "coordinateSource": "https://www.openstreetmap.org/way/29474883"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "moeders",
+      "name": "Moeders",
+      "category": "restaurant",
+      "zone": "Jordaan",
+      "address": "Rozengracht 251, Amsterdam, Paesi Bassi",
+      "description": "Cucina casalinga olandese, stamppot e stufati.",
+      "sourceIds": [
+        "moeders"
+      ],
+      "budgetPerPerson": [
+        30,
+        40
+      ],
+      "budgetStatus": "estimate",
+      "bookingStatus": "recommended_unconfirmed",
+      "website": "https://www.moeders.com/en/home",
+      "coordinates": [
+        4.8749777,
+        52.3718427
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/1328355092"
+    },
+    {
+      "id": "winkel",
+      "name": "Winkel 43",
+      "category": "cafe",
+      "zone": "Jordaan",
+      "address": "Noordermarkt 43, Amsterdam, Paesi Bassi",
+      "description": "Torta di mele con panna; merenda.",
+      "sourceIds": [
+        "winkel"
+      ],
+      "budgetPerPerson": [
+        6,
+        12
+      ],
+      "budgetStatus": "estimate",
+      "website": "https://www.winkel43.nl/en/",
+      "coordinates": [
+        4.8862338,
+        52.3790841
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/13404073479"
+    },
+    {
+      "id": "hannekes",
+      "name": "Hannekes Boom",
+      "category": "restaurant",
+      "zone": "Oosterdok",
+      "address": "Dijksgracht 4, Amsterdam, Paesi Bassi",
+      "description": "Locale informale sul porto; adatto a pranzo.",
+      "sourceIds": [
+        "hannekes"
+      ],
+      "budgetPerPerson": [
+        20,
+        30
+      ],
+      "budgetStatus": "estimate",
+      "website": "https://hannekesboom.nl/en/contact/",
+      "coordinates": [
+        4.9116163,
+        52.3762934
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/1386079220"
+    },
+    {
+      "id": "sluisje",
+      "name": "Café ’t Sluisje",
+      "category": "cafe",
+      "zone": "Noord",
+      "address": "Nieuwendammerdijk 297, Amsterdam, Paesi Bassi",
+      "description": "Caffè storico del quartiere; verificare servizio cucina per cena.",
+      "sourceIds": [
+        "sluisje"
+      ],
+      "budgetPerPerson": [
+        15,
+        30
+      ],
+      "budgetStatus": "estimate",
+      "website": "https://cafehetsluisje.nl/contact/",
+      "coordinates": [
+        4.9382277,
+        52.3912178
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/391800517"
+    },
+    {
+      "id": "heem",
+      "name": "’t Heemelrijck",
+      "category": "restaurant",
+      "zone": "De Pijp",
+      "address": "Van Woustraat 23, Amsterdam, Paesi Bassi",
+      "description": "Alternativa per cucina tradizionale, zuppe e stamppot.",
+      "sourceIds": [
+        "heem"
+      ],
+      "budgetPerPerson": [
+        20,
+        35
+      ],
+      "budgetStatus": "estimate",
+      "website": "https://www.heemelrijck.nl/locaties/de-pijp",
+      "coordinates": [
+        4.8999013,
+        52.3568154
+      ],
+      "coordinatePrecision": "poi",
+      "coordinateSource": "https://www.openstreetmap.org/node/2817534355"
+    }
+  ],
+  "foods": [
+    {
+      "id": "kibbeling",
+      "name": "Kibbeling",
+      "description": "Bocconcini di pesce fritto e salsa all’aglio",
+      "where": "Albert Cuyp",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "haring",
+      "name": "Haring",
+      "description": "Aringa con cipolla e cetriolini, anche in panino",
+      "where": "Bancarelle di pesce",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "patat",
+      "name": "Patat oorlog",
+      "description": "Patatine con salsa di arachidi, maionese e cipolla",
+      "where": "Friggitorie",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "bitterballen",
+      "name": "Bitterballen",
+      "description": "Crocchette di ragù di carne",
+      "where": "Caffè e pub",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "kroket",
+      "name": "Kroket e frikandel",
+      "description": "Snack caldi di carne; provare i distributori FEBO",
+      "where": "FEBO",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "stamppot",
+      "name": "Stamppot",
+      "description": "Patate e verdure schiacciate con salsiccia",
+      "where": "Moeders",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "erwtensoep",
+      "name": "Erwtensoep",
+      "description": "Zuppa densa di piselli e carne",
+      "where": "Ristoranti tipici",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "stroopwafel",
+      "name": "Stroopwafel",
+      "description": "Cialde con sciroppo al caramello",
+      "where": "Albert Cuyp",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "poffertjes",
+      "name": "Poffertjes",
+      "description": "Mini pancake con burro e zucchero",
+      "where": "Mercatini",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "oliebollen",
+      "name": "Oliebollen",
+      "description": "Frittelle dolci invernali",
+      "where": "Mercatino natalizio",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "appeltaart",
+      "name": "Appeltaart",
+      "description": "Torta di mele con panna",
+      "where": "Winkel 43",
+      "initialStatus": "not_tried"
+    },
+    {
+      "id": "rijsttafel",
+      "name": "Rijsttafel",
+      "description": "Degustazione di piatti indonesiani da condividere",
+      "where": "Ristoranti indonesiani",
+      "initialStatus": "not_tried"
+    }
+  ],
+  "transport": [
+    {
+      "id": "airport_train",
+      "name": "Treno Schiphol–Centraal",
+      "familyOneWay": 22,
+      "familyReturn": 44,
+      "status": "from",
+      "description": "Da 5,50 € a persona a tratta; circa 16 min di treno. Biglietti NS o OVpay, un mezzo di pagamento a persona.",
+      "sourceIds": [
+        "airport_train",
+        "ns"
+      ]
+    },
+    {
+      "id": "gvb_group",
+      "name": "GVB gruppo 24 ore",
+      "familyTotal": 27,
+      "status": "published",
+      "description": "Massimo 5 viaggiatori insieme. Tram, bus GVB e metro; non include treni NS o bus regionali di altri operatori. Attivare quando conviene.",
+      "sourceIds": [
+        "gvb_group"
+      ]
+    },
+    {
+      "id": "ferry",
+      "name": "Traghetti F2 / F3",
+      "familyTotal": 0,
+      "status": "published",
+      "description": "F2 IJplein–Centraal per hotel; F3 Buiksloterweg–Centraal per A’DAM, gratuito. Verificare orari F2 prima del rientro serale.",
+      "sourceIds": [
+        "ferry"
+      ]
+    },
+    {
+      "id": "zaan_train",
+      "name": "Treno per Zaanse Schans",
+      "familyReturn": 33.6,
+      "status": "estimate",
+      "description": "Stima 4,20 € a persona a tratta; verificare entrambe le direzioni nel planner NS. Alternativa autobus 800 (tariffa separata).",
+      "sourceIds": [
+        "zaan_train",
+        "zaan"
+      ]
+    },
+    {
+      "id": "metro",
+      "name": "Metro 52",
+      "description": "Noorderpark → Centraal → Rokin → Vijzelgracht → De Pijp. Per viaggio singolo valutare OVpay, check-in e check-out con stesso dispositivo.",
+      "sourceIds": [
+        "hotel",
+        "gvb"
+      ]
+    },
+    {
+      "id": "citycard",
+      "name": "I amsterdam City Card",
+      "description": "Non include Van Gogh e Anna Frank; ragazzi già gratuiti in due musei. Confrontare separatamente per adulti solo se si raggruppano le attrazioni incluse; non assumere che la crociera speciale Light Festival sia inclusa.",
+      "sourceIds": [
+        "citycard"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "anne",
+      "placeId": "anne",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-07",
+      "proposedTime": "14:00",
+      "priority": 1
+    },
+    {
+      "id": "vangogh",
+      "placeId": "vangogh",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-05",
+      "proposedTime": "09:30",
+      "priority": 1
+    },
+    {
+      "id": "light",
+      "placeId": "light",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-07",
+      "proposedTime": "17:30",
+      "priority": 2
+    },
+    {
+      "id": "rijks",
+      "placeId": "rijks",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-07",
+      "proposedTime": "09:00",
+      "priority": 2
+    },
+    {
+      "id": "nemo",
+      "placeId": "nemo",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-08",
+      "proposedTime": "10:00",
+      "priority": 2
+    },
+    {
+      "id": "adam",
+      "placeId": "adam",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-06",
+      "proposedTime": "15:30",
+      "priority": 3
+    },
+    {
+      "id": "moeders",
+      "placeId": "moeders",
+      "status": "not_booked_or_unknown",
+      "proposedDate": "2026-12-07",
+      "proposedTime": "19:30",
+      "priority": 3
+    }
+  ],
+  "checklist": [
+    {
+      "id": "anne",
+      "placeId": "anne",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "vangogh",
+      "placeId": "vangogh",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "rijks",
+      "placeId": "rijks",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "nemo",
+      "placeId": "nemo",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "adam",
+      "placeId": "adam",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "light",
+      "placeId": "light",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "bike",
+      "placeId": "bike",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "zaanse",
+      "placeId": "zaanse",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "dekat",
+      "placeId": "dekat",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "christmas",
+      "placeId": "christmas",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "albert",
+      "placeId": "albert",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "dam",
+      "placeId": "dam",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "jordaan",
+      "placeId": "jordaan",
+      "initialStatus": "not_visited"
+    },
+    {
+      "id": "nine",
+      "placeId": "nine",
+      "initialStatus": "not_visited"
+    }
+  ],
+  "budget": {
+    "attractionsAndExperiences": 526.3,
+    "airportTrainReturn": 44,
+    "zaanseTrainReturnEstimate": 33.6,
+    "gvbGroupTicketsScenario": 2,
+    "gvbGroupTicketsTotal": 54,
+    "totalIndicative": 657.9,
+    "excludes": [
+      "Pasti",
+      "Hotel",
+      "Voli",
+      "Assicurazione bici",
+      "Extra e trasporti aggiuntivi"
+    ],
+    "note": "Scenario di riferimento: 4 persone, tutte le attività con altalena, un mulino e tre ore di bici; tariffe minime e stime non garantite."
+  },
+  "practicalInfo": {
+    "emergencyNumber": "112",
+    "offlineAdvice": [
+      "Scaricare mappe offline prima di partire; navigazione a piedi e in bici può richiedere connessione o app specifica.",
+      "Salvare biglietti e documenti in Wallet o File su iPhone, senza caricarli nel repository.",
+      "Verificare in modalità aereo l’app installata; link esterni richiedono Internet."
+    ],
+    "bookingWarning": "Nessuna disponibilità o prenotazione confermata. Gli orari in programma sono indicativi, salvo orario volo di ritorno fornito dall’utente. Verificare le aperture dei ristoranti e gli orari dei mezzi il giorno stesso.",
+    "returnPlan": "Obiettivo Schiphol 18:30 o prima; seguire le indicazioni della compagnia aerea."
+  },
+  "sources": {
+    "hotel": {
+      "url": "https://www.ihotel.nl/about",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "gvb": {
+      "url": "https://www.gvb.nl/en/tourist-en",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "gvb_group": {
+      "url": "https://gvb.nl/en/travel-products/hour-and-day-tickets/gvb-group-day-ticket",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "ferry": {
+      "url": "https://www.gvb.nl/en/travel-products/ferry-tickets",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "airport_train": {
+      "url": "https://www.ns.nl/en/routes/amsterdam-to-schiphol-airport",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "airport": {
+      "url": "https://www.schiphol.nl/en/blog/when-do-i-need-to-be-where-at-schiphol/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "ns": {
+      "url": "https://www.ns.nl/en",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "zaan_train": {
+      "url": "https://www.ns.nl/en/routes/zaandijk-zaanse-schans-to-amsterdam",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "van_gogh": {
+      "url": "https://www.vangoghmuseum.nl/it/prepara-la-tua-visita",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "rijks": {
+      "url": "https://www.rijksmuseum.nl/en/visit/practical-info/opening-hours-and-prices",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "anne": {
+      "url": "https://www.annefrank.org/en/museum/tickets/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "nemo": {
+      "url": "https://www.nemosciencemuseum.nl/en/plan-your-visit",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "nemo_price": {
+      "url": "https://www.nemosciencemuseum.nl/en/plan-your-visit/frequently-asked-questions",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "adam": {
+      "url": "https://www.adamlookout.com/en/tickets/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "light": {
+      "url": "https://amsterdamlightfestival.com/en/dates-hours",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "light_price": {
+      "url": "https://amsterdamlightfestival.com/en/FAQ-tickets",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "light_duration": {
+      "url": "https://amsterdamlightfestival.com/en/FAQ-Cruise",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "cruise": {
+      "url": "https://www.stromma.com/en-nl/amsterdam/amsterdam-light-festival/amsterdam-light-festival-cruise/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "zaan": {
+      "url": "https://www.dezaanseschans.nl/en",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "mills": {
+      "url": "https://www.zaanschemolen.nl/en/opening-hours-and-prices/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "bike": {
+      "url": "https://www.macbike.nl/en/bike-rentals/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "bike_contact": {
+      "url": "https://www.macbike.nl/en/contact/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "market": {
+      "url": "https://albertcuyp-markt.amsterdam/openingstijden/?lang=en",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "christmas": {
+      "url": "https://icevillage.nl/en",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "moeders": {
+      "url": "https://www.moeders.com/en/home",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "winkel": {
+      "url": "https://www.winkel43.nl/en/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "hannekes": {
+      "url": "https://hannekesboom.nl/en/contact/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "sluisje": {
+      "url": "https://cafehetsluisje.nl/contact/",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "heem": {
+      "url": "https://www.heemelrijck.nl/locaties/de-pijp",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    },
+    "citycard": {
+      "url": "https://www.iamsterdam.com/it/biglietti/i-amsterdam-city-card/city-card-faq",
+      "reviewedOn": "2026-12-03",
+      "note": "Riferimento ufficiale; non implica disponibilità live."
+    }
+  }
+}

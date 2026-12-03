@@ -1,0 +1,17 @@
+.DS_Store
+.playwright-mcp/
+tools/cache/
+**/__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.vercel/
+*.log
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+exports/
+backups/

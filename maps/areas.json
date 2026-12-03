@@ -1,0 +1,11 @@
+{
+  "source": "https://build.protomaps.com/20261202.pmtiles",
+  "sourceDate": "2026-12-02",
+  "tileVersion": "Protomaps basemap v4",
+  "maxZoom": 15,
+  "areas": [
+    { "id": "amsterdam", "name": "Amsterdam", "bbox": [4.73, 52.29, 5.02, 52.43], "center": [4.9041, 52.3676], "zoom": 12 },
+    { "id": "zaanse-schans", "name": "Zaanse Schans", "bbox": [4.77, 52.43, 4.90, 52.51], "center": [4.8165, 52.4739], "zoom": 13 },
+    { "id": "schiphol", "name": "Schiphol", "bbox": [4.68, 52.27, 4.81, 52.34], "center": [4.7610, 52.3086], "zoom": 13 }
+  ]
+}

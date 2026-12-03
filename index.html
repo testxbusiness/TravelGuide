@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Guida offline per un viaggio in famiglia ad Amsterdam, 4–8 dicembre 2026.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TravelGuide">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/assets/icon-180.png">
+  <link rel="icon" type="image/png" href="/assets/icon-192.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/assets/map/vendor/maplibre-gl.css">
+  <script defer src="/assets/map/vendor/pmtiles.js"></script>
+  <script defer src="/app.js"></script>
+  <title>TravelGuide · Amsterdam</title>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">T</span><span>TravelGuide<span class="brand-comma">.</span></span></div>
+      <div class="top-actions">
+        <button id="theme-button" class="icon-button" type="button" aria-label="Attiva modalità scura" title="Cambia tema"></button>
+        <button id="offline-button" class="offline-pill" type="button" aria-label="Stato offline"><span class="status-dot"></span><span id="offline-label">Preparazione…</span></button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><div class="loading-state"><span class="loading-spinner" aria-hidden="true"></span><p>Prepariamo la tua guida…</p></div></main>
+    <nav class="bottom-nav" aria-label="Navigazione principale">
+      <button data-nav="home" class="nav-item active" aria-current="page" type="button"><span data-icon="home"></span><span>Oggi</span></button>
+      <button data-nav="itinerary" class="nav-item" type="button"><span data-icon="calendar"></span><span>Itinerario</span></button>
+      <button data-nav="explore" class="nav-item" type="button"><span data-icon="compass"></span><span>Esplora</span></button>
+      <button data-nav="map" class="nav-item" type="button"><span data-icon="pin"></span><span>Mappa</span></button>
+      <button data-nav="food" class="nav-item" type="button"><span data-icon="food"></span><span>Gusto</span></button>
+      <button data-nav="practical" class="nav-item" type="button"><span data-icon="route"></span><span>Pratico</span></button>
+      <button data-nav="checklist" class="nav-item" type="button"><span data-icon="check"></span><span>Visitati</span></button>
+    </nav>
+    <button id="hotel-shortcut" class="hotel-shortcut" type="button"><span data-icon="pin"></span>Torna in hotel</button>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="offline-dialog" class="sheet" aria-labelledby="offline-title"><div class="sheet-head"><h2 id="offline-title">La guida offline</h2><button class="icon-button close-dialog" type="button" aria-label="Chiudi"></button></div><div id="offline-content"></div></dialog>
+  <dialog id="update-dialog" class="sheet" aria-labelledby="update-title"><div class="sheet-head"><h2 id="update-title">Aggiornamento disponibile</h2><button class="icon-button close-dialog" type="button" aria-label="Chiudi"></button></div><p>Una nuova versione della guida è pronta. Le modifiche personali restano salvate.</p><button id="apply-update" class="button primary full" type="button">Aggiorna ora</button></dialog>
+  <dialog id="booking-dialog" class="sheet" aria-labelledby="booking-title"><div class="sheet-head"><h2 id="booking-title">Conferma prenotazione</h2><button class="icon-button close-dialog" type="button" aria-label="Chiudi"></button></div><p>Inserisci data e ora presenti nella prenotazione effettiva. L’orario proposto nel programma non vale come conferma.</p><form id="booking-form"><input id="booking-id" type="hidden"><label class="field">Data confermata<input id="booking-date" type="date" required></label><label class="field">Ora confermata<input id="booking-time" type="time" required></label><label class="field">Riferimento (facoltativo)<input id="booking-reference" type="text" maxlength="120" autocomplete="off"></label><button class="button primary full" type="submit">Salva conferma</button></form></dialog>
+</body>
+</html>

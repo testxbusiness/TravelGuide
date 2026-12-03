@@ -1,0 +1,76 @@
+{
+  "version": "2026-12-02-z15",
+  "generatedAt": "2026-12-03T11:10:58.771640+00:00",
+  "source": "https://build.protomaps.com/20261202.pmtiles",
+  "attribution": "© OpenStreetMap contributors · Protomaps",
+  "license": "ODbL Produced Work; OpenStreetMap attribution required",
+  "totalBytes": 48916618,
+  "areas": [
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "bbox": [
+        4.73,
+        52.29,
+        5.02,
+        52.43
+      ],
+      "center": [
+        4.9041,
+        52.3676
+      ],
+      "zoom": 12,
+      "file": "/maps/amsterdam.pmtiles",
+      "bytes": 34541950,
+      "sha256": "55f4febea056c6cb951013a2ed77953a18a41b1306b302ae7247f7b3cb70a068",
+      "minZoom": 0,
+      "maxZoom": 15,
+      "sourceDate": "2026-12-02",
+      "tileVersion": "Protomaps basemap v4"
+    },
+    {
+      "id": "zaanse-schans",
+      "name": "Zaanse Schans",
+      "bbox": [
+        4.77,
+        52.43,
+        4.9,
+        52.51
+      ],
+      "center": [
+        4.8165,
+        52.4739
+      ],
+      "zoom": 13,
+      "file": "/maps/zaanse-schans.pmtiles",
+      "bytes": 8715691,
+      "sha256": "d73efeba88e582b3037fd1a56fa38d78a1616c9d9a4d1383a380908b752afea0",
+      "minZoom": 0,
+      "maxZoom": 15,
+      "sourceDate": "2026-12-02",
+      "tileVersion": "Protomaps basemap v4"
+    },
+    {
+      "id": "schiphol",
+      "name": "Schiphol",
+      "bbox": [
+        4.68,
+        52.27,
+        4.81,
+        52.34
+      ],
+      "center": [
+        4.761,
+        52.3086
+      ],
+      "zoom": 13,
+      "file": "/maps/schiphol.pmtiles",
+      "bytes": 5658977,
+      "sha256": "64ccbff4cbabaa98668c225dbda8c1e2d02e49458260ed2f94c54c301d204c7c",
+      "minZoom": 0,
+      "maxZoom": 15,
+      "sourceDate": "2026-12-02",
+      "tileVersion": "Protomaps basemap v4"
+    }
+  ]
+}
